@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import worker from '../oauth/worker.mjs';
+const env={GITHUB_CLIENT_ID:'test-client',GITHUB_CLIENT_SECRET:'test-secret',STATE_SECRET:'test-state-secret-32-characters-or-more',SITE_ORIGIN:'https://raultovar82.github.io',GITHUB_REPO:'raultovar82/vcf-vvf'};
+test('fails closed when credentials are missing',async()=>{const r=await worker.fetch(new Request('https://auth.example/auth'),{});assert.equal(r.status,503);});
+test('authorization uses PKCE and a secure transaction cookie',async()=>{const r=await worker.fetch(new Request('https://auth.example/auth'),env);assert.equal(r.status,302);const u=new URL(r.headers.get('location'));assert.equal(u.hostname,'github.com');assert.equal(u.searchParams.get('scope'),'public_repo');assert.equal(u.searchParams.get('code_challenge_method'),'S256');assert.ok(u.searchParams.get('state'));assert.match(r.headers.get('set-cookie'),/HttpOnly; Secure; SameSite=Lax/);});
+test('callback rejects missing and tampered state',async()=>{const r=await worker.fetch(new Request('https://auth.example/callback?code=abc&state=bad',{headers:{Cookie:'__Host-vcfstack-oauth=tampered'}}),env);assert.equal(r.status,400);assert.equal(r.headers.get('cache-control'),'no-store');});
+test('callback checks repository permission before delivering token',async()=>{
+ const start=await worker.fetch(new Request('https://auth.example/auth'),env);const state=new URL(start.headers.get('location')).searchParams.get('state');const cookie=start.headers.get('set-cookie').split(';')[0];const original=globalThis.fetch;let calls=0;
+ try{globalThis.fetch=async()=>{calls++;return calls===1?Response.json({access_token:'fake-test-token'}):Response.json({permissions:{push:false}});};const r=await worker.fetch(new Request('https://auth.example/callback?code=test&state='+state,{headers:{Cookie:cookie}}),env);assert.equal(r.status,403);assert.ok(!(await r.text()).includes('fake-test-token'));}finally{globalThis.fetch=original;}
+});
+test('authorized callback limits message origin and protects token response',async()=>{
+ const start=await worker.fetch(new Request('https://auth.example/auth'),env);const state=new URL(start.headers.get('location')).searchParams.get('state');const cookie=start.headers.get('set-cookie').split(';')[0];const original=globalThis.fetch;let calls=0;
+ try{globalThis.fetch=async()=>{calls++;return calls===1?Response.json({access_token:'fake-test-token'}):Response.json({permissions:{push:true}});};const r=await worker.fetch(new Request('https://auth.example/callback?code=test&state='+state,{headers:{Cookie:cookie}}),env);assert.equal(r.status,200);const text=await r.text();assert.ok(text.includes('https://raultovar82.github.io'));assert.ok(text.includes('authentication:github:success'));assert.ok(text.includes('e.source!==window.opener'));assert.ok(!text.includes("postMessage('*'"));assert.match(r.headers.get('content-security-policy'),/frame-ancestors 'none'/);assert.match(r.headers.get('set-cookie'),/Max-Age=0/);}finally{globalThis.fetch=original;}
+});

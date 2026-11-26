@@ -1,0 +1,1 @@
+{"name":"vcfstack-portal","version":"1.0.0","private":true,"type":"module","scripts":{"check":"node --check site/assets/app.js && node --check site/admin/admin.js && node --check oauth/worker.mjs","test":"node --test tests/*.test.mjs"}}

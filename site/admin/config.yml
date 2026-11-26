@@ -1,0 +1,70 @@
+backend:
+  name: github
+  repo: raultovar82/vcf-vvf
+  branch: main
+  base_url: https://AUTH-URL-PENDIENTE.invalid
+  auth_endpoint: auth
+site_url: https://raultovar82.github.io/vcf-vvf/
+display_url: https://raultovar82.github.io/vcf-vvf/
+locale: es
+media_folder: site/uploads
+public_folder: /vcf-vvf/uploads
+publish_mode: simple
+collections:
+  - name: portal
+    label: Contenido del portal
+    files:
+      - name: contenido
+        label: Inicio, soluciones, webinars y biblioteca
+        file: site/data/content.json
+        format: json
+        fields:
+          - name: site
+            label: Inicio
+            widget: object
+            fields:
+              - {name: heroTitle, label: Título principal, widget: string}
+              - {name: heroAccent, label: Título destacado, widget: string}
+              - {name: description, label: Presentación, widget: text}
+          - name: solutions
+            label: Soluciones VCF 9
+            widget: list
+            summary: '{{fields.title}}'
+            fields:
+              - {name: id, label: Identificador único sin espacios, widget: string, pattern: ['^[a-z0-9-]+$', 'Usa minúsculas, números y guiones.']}
+              - {name: title, label: Nombre completo, widget: string}
+              - {name: shortTitle, label: Nombre corto para filtros, widget: string}
+              - {name: icon, label: Icono, widget: select, options: [operations, automation, nsx, vsan, vks, ai]}
+              - {name: description, label: Descripción, widget: text}
+              - {name: topics, label: Temas para comenzar, widget: list}
+              - {name: url, label: Enlace oficial HTTPS, widget: string, pattern: ['^https://.+', 'Introduce una URL HTTPS.']}
+          - name: webinars
+            label: Webinars y videos
+            widget: list
+            summary: '{{fields.title}}'
+            fields:
+              - {name: id, label: Identificador único sin espacios, widget: string, pattern: ['^[a-z0-9-]+$', 'Usa minúsculas, números y guiones.']}
+              - {name: title, label: Título, widget: string}
+              - {name: coverTitle, label: Texto en portada del video, widget: string}
+              - {name: description, label: Descripción, widget: text}
+              - {name: category, label: Solución, widget: select, options: [General, Operations, Automation, NSX, vSAN, VKS, Private AI]}
+              - {name: type, label: Tipo, widget: select, options: [Webinar, Demostración, Video introductorio]}
+              - {name: date, label: Fecha de la sesión, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD, required: false}
+              - {name: speaker, label: Ponente u organización, widget: string}
+              - {name: language, label: Idioma del video, widget: string, default: Español}
+              - {name: url, label: URL del video HTTPS —YouTube o Brightcove—, widget: string, pattern: ['^https://.+', 'Introduce una URL HTTPS.']}
+              - {name: material, label: Material de apoyo —URL HTTPS o archivo subido—, widget: file, required: false, media_folder: /site/uploads, public_folder: /vcf-vvf/uploads}
+              - {name: published, label: Visible en el portal, widget: boolean, default: false}
+          - name: resources
+            label: Biblioteca técnica
+            widget: list
+            summary: '{{fields.title}}'
+            fields:
+              - {name: id, label: Identificador único, widget: string, pattern: ['^[a-z0-9-]+$', 'Usa minúsculas, números y guiones.']}
+              - {name: title, label: Título, widget: string}
+              - {name: description, label: Descripción, widget: text}
+              - {name: category, label: Solución, widget: select, options: [General, Operations, Automation, NSX, vSAN, VKS, Private AI]}
+              - {name: type, label: Tipo de recurso, widget: select, options: [Guía, Arquitectura, Procedimiento, Documentación, Documento, Herramienta]}
+              - {name: url, label: Enlace o archivo, widget: file, media_folder: /site/uploads, public_folder: /vcf-vvf/uploads}
+              - {name: featured, label: Destacado en Inicio, widget: boolean, default: false}
+              - {name: download, label: Mostrar como material descargable, widget: boolean, default: false}

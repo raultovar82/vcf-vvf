@@ -1,0 +1,8 @@
+name = "vcfstack-cms-auth"
+main = "worker.mjs"
+compatibility_date = "2026-11-01"
+
+[vars]
+SITE_ORIGIN = "https://raultovar82.github.io"
+GITHUB_REPO = "raultovar82/vcf-vvf"
+# Set GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET and STATE_SECRET as Worker secrets.

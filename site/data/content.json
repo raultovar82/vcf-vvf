@@ -1,0 +1,219 @@
+{
+  "site": {
+    "heroTitle": "Conocimiento para tu",
+    "heroAccent": "nube privada.",
+    "description": "Explora el ecosistema VCF 9. Aprende con videos, encuentra documentación técnica y conecta las ideas con tu próxima implementación."
+  },
+  "solutions": [
+    {
+      "id": "operations",
+      "title": "VCF Operations",
+      "shortTitle": "Operations",
+      "icon": "operations",
+      "description": "Visibilidad de salud, rendimiento y capacidad para tomar mejores decisiones operativas.",
+      "topics": [
+        "Salud y rendimiento de la plataforma",
+        "Capacidad y optimización de recursos",
+        "Alertas, dashboards y operación diaria"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vcf-operations"
+    },
+    {
+      "id": "automation",
+      "title": "VCF Automation",
+      "shortTitle": "Automation",
+      "icon": "automation",
+      "description": "Aprovisionamiento y consumo de servicios de nube privada con políticas y gobierno.",
+      "topics": [
+        "Catálogo de servicios y autoservicio",
+        "Organizaciones, proyectos y políticas",
+        "Orquestación y ciclo de vida de cargas"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vcf-automation"
+    },
+    {
+      "id": "nsx",
+      "title": "VMware NSX",
+      "shortTitle": "NSX",
+      "icon": "nsx",
+      "description": "Redes y seguridad definidas por software para conectar y proteger las cargas de trabajo.",
+      "topics": [
+        "Diseño de conectividad y segmentación",
+        "Políticas de red y seguridad",
+        "Validación de flujos y dependencias"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/nsx"
+    },
+    {
+      "id": "vsan",
+      "title": "VMware vSAN",
+      "shortTitle": "vSAN",
+      "icon": "vsan",
+      "description": "Almacenamiento definido por software integrado con la plataforma de virtualización.",
+      "topics": [
+        "Arquitecturas y compatibilidad",
+        "Políticas de almacenamiento y disponibilidad",
+        "Salud, capacidad y mantenimiento"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vsan"
+    },
+    {
+      "id": "vks",
+      "title": "vSphere Kubernetes Service",
+      "shortTitle": "VKS",
+      "icon": "vks",
+      "description": "Una base Kubernetes integrada con vSphere para aplicaciones y servicios modernos.",
+      "topics": [
+        "Supervisor y namespaces",
+        "Clústeres Kubernetes y conectividad",
+        "Versiones, disponibilidad y ciclo de vida"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vsphere-kubernetes-service"
+    },
+    {
+      "id": "private-ai",
+      "title": "VCF Private AI Services",
+      "shortTitle": "Private AI",
+      "icon": "ai",
+      "description": "Modelos, conocimiento y agentes de IA próximos a los datos de tu organización.",
+      "topics": [
+        "Model Runtime y endpoints",
+        "Agent Builder y búsqueda documental",
+        "Integración MCP y gobierno de herramientas"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vcf-private-ai-services"
+    }
+  ],
+  "webinars": [
+    {
+      "id": "mcp-governance",
+      "title": "MCP con gobierno: conecta tus agentes con herramientas",
+      "coverTitle": "Agentes conectados. Herramientas bajo control.",
+      "description": "Demostración oficial de la integración de agentes de IA con herramientas internas y externas mediante MCP en VCF Private AI Services. Audio en el idioma original.",
+      "category": "Private AI",
+      "type": "Demostración",
+      "date": null,
+      "speaker": "VMware by Broadcom",
+      "language": "Inglés",
+      "url": "https://players.brightcove.net/6415665063001/83iWkhhmz_default/index.html?videoId=6392319601112",
+      "material": "https://www.vmware.com/products/cloud-infrastructure/vcf-private-ai-services",
+      "published": true
+    },
+    {
+      "id": "private-ai-overview",
+      "title": "Por qué Private AI: privacidad, control y elección",
+      "coverTitle": "La inteligencia, cerca de tus datos.",
+      "description": "Video oficial introductorio sobre el valor de Private AI para las organizaciones. Consulta la página del fabricante para ampliar la información.",
+      "category": "Private AI",
+      "type": "Video introductorio",
+      "date": null,
+      "speaker": "VMware by Broadcom",
+      "language": "Inglés",
+      "url": "https://players.brightcove.net/6415665063001/83iWkhhmz_default/index.html?videoId=6394047472112",
+      "material": "https://www.vmware.com/products/cloud-infrastructure/vcf-private-ai-services",
+      "published": true
+    }
+  ],
+  "resources": [
+    {
+      "id": "vcf-docs",
+      "title": "Documentación de VMware Cloud Foundation",
+      "description": "Accede a la documentación del fabricante y selecciona la versión correspondiente a tu plataforma.",
+      "category": "General",
+      "type": "Documentación",
+      "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vcf.html",
+      "featured": true,
+      "download": false
+    },
+    {
+      "id": "private-ai-net",
+      "title": "Diseño de red para Private AI Services",
+      "description": "Comprende el papel de Supervisor y las alternativas de conectividad para desplegar servicios de IA.",
+      "category": "Private AI",
+      "type": "Arquitectura",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/06/11/deploying-vmware-cloud-foundation-private-ai-services-navigating-supervisor-networking-stack/",
+      "featured": true,
+      "download": false
+    },
+    {
+      "id": "hardening",
+      "title": "Guías de seguridad y cumplimiento VCF",
+      "description": "Referencias oficiales para fortalecer la configuración y documentar las decisiones de seguridad.",
+      "category": "NSX",
+      "type": "Guía",
+      "url": "https://github.com/vmware/vcf-security-and-compliance-guidelines",
+      "featured": true,
+      "download": false
+    },
+    {
+      "id": "pais-activation",
+      "title": "Activación de Private AI Services",
+      "description": "Descripción y demostración del proceso de activación de los servicios de modelos, indexación y agentes.",
+      "category": "Private AI",
+      "type": "Procedimiento",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/01/15/activate-vcf-private-ai-services/",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "compatibility",
+      "title": "Guía de compatibilidad Broadcom",
+      "description": "Consulta compatibilidad de servidores y componentes antes de planificar un cambio.",
+      "category": "General",
+      "type": "Herramienta",
+      "url": "https://compatibilityguide.broadcom.com/",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "operations-sizing",
+      "title": "Dimensionamiento de VCF Operations 9.0",
+      "description": "Guía de sizing para la versión 9.0. Confirma los requisitos específicos si trabajas con otra versión.",
+      "category": "Operations",
+      "type": "Guía",
+      "url": "https://knowledge.broadcom.com/external/article/397782/vcf-operations-90-sizing-guidelines.html",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "automation-ds",
+      "title": "Ficha técnica de VCF Automation",
+      "description": "Capacidades y opciones de automatización de la nube privada descritas por el fabricante.",
+      "category": "Automation",
+      "type": "Documento",
+      "url": "https://www.vmware.com/docs/vcf-automation-datasheet",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "vsan-docs",
+      "title": "Documentación de VMware vSAN",
+      "description": "Referencia de producto para explorar arquitectura, operaciones y políticas de almacenamiento.",
+      "category": "vSAN",
+      "type": "Documentación",
+      "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsan.html",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "vks-api",
+      "title": "API de gestión de Supervisor",
+      "description": "Referencia de la API para consultar y configurar el plano de control de Supervisor.",
+      "category": "VKS",
+      "type": "Documentación",
+      "url": "https://developer.broadcom.com/xapis/vsphere-automation-api/latest/data-structures/Vcenter%20NamespaceManagement%20Supervisors%20ControlPlane/",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "pais-api",
+      "title": "API de Private AI Services",
+      "description": "Referencia para agentes, bases de conocimiento, modelos y herramientas MCP.",
+      "category": "Private AI",
+      "type": "Documentación",
+      "url": "https://developer.broadcom.com/xapis/vmware-private-ai-service-api/latest/operation-index/",
+      "featured": false,
+      "download": false
+    }
+  ]
+}

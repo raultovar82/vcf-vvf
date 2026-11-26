@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VCFSTACK · Conocimiento para tu nube privada</title>
+  <meta name="description" content="Explora VMware Cloud Foundation: soluciones, webinars y una biblioteca técnica para diseñar, operar y modernizar tu nube privada.">
+  <meta name="theme-color" content="#005f86">
+  <link rel="icon" href="site/assets/favicon.svg" type="image/svg+xml">
+  <style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap');
+:root{--blue:#005f86;--teal:#007f8f;--cyan:#009db7;--green:#65bd32;--purple:#633baa;--ink:#122f41;--muted:#5b6f7a;--line:#dce7eb;--paper:#f3f8fa;--white:#fff;--radius:14px;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:white;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}button:disabled{cursor:default}.wrap{width:min(1256px,calc(100% - 80px));margin:auto}.utility{background:#f0f1f2;font-size:12px;letter-spacing:.09em;color:#58707c}.utility .wrap{display:flex;align-items:center;justify-content:space-between;height:36px}.utility a{display:flex;align-items:center;gap:9px;font-size:13px;letter-spacing:0}.utility svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7}.header{background:rgba(255,255,255,.98);position:sticky;top:0;z-index:10}.navrow{height:98px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,Arial,sans-serif;font-size:25px;font-weight:800;letter-spacing:-1px}.brandlight{font-weight:400}.brand small{display:block;font-family:'DM Sans',Arial,sans-serif;font-size:9px;letter-spacing:.2em;font-weight:600;margin-top:3px}.brandmark{width:32px;display:grid;gap:4px;transform:skewY(-22deg)}.brandmark i{display:block;height:7px;background:var(--teal);border-radius:2px}.brandmark i:nth-child(2){background:var(--cyan);width:27px}.brandmark i:nth-child(3){background:var(--green);width:22px}nav{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:500}nav a{padding:14px 0;position:relative;color:#52616c}nav a.active{color:var(--blue)}nav a.active:after{content:'';height:3px;background:var(--teal);position:absolute;bottom:4px;left:0;right:0;border-radius:3px}.spectrum{height:5px;background:linear-gradient(90deg,var(--green),#2abda2 29%,var(--cyan) 51%,var(--blue) 72%,var(--purple))}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:white;border:1px solid var(--blue);padding:15px 23px;border-radius:5px;font-size:14px;font-weight:600;line-height:1.3;transition:background .2s,transform .2s}.button:hover{background:#004c6d;transform:translateY(-1px)}.button.small{padding:12px 18px;font-size:13px}.button.outline{background:white;color:var(--blue);border-color:#b8cdd8}.button.outline:hover{background:#eaf4f8}.button.light{background:white;color:var(--blue);border-color:white}.menu-toggle{display:none}.eyebrow{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}h1,h2,h3,h4{font-family:Manrope,Arial,sans-serif;line-height:1.15;letter-spacing:-.035em;margin:0;font-weight:650}p{line-height:1.7;color:var(--muted)}.hero{position:relative;overflow:hidden;background:linear-gradient(105deg,#fff 38%,#f3fafb 100%)}.hero-grid{min-height:560px;display:grid;grid-template-columns:1.07fr 1fr;align-items:center;gap:45px;padding-top:50px;padding-bottom:48px}.hero h1{font-size:clamp(40px,4.2vw,60px);line-height:1.12;margin:20px 0;max-width:640px;font-weight:500}.hero h1 em{font-style:normal;color:var(--teal)}.hero p{font-size:17px;max-width:540px}.hero-actions{display:flex;gap:13px;margin-top:27px}.hero-note{display:flex;align-items:center;gap:9px;font-size:12px;color:#667c86;margin-top:24px}.hero-note span{width:17px;height:17px;border:1px solid #8abcae;border-radius:50%;display:grid;place-items:center;color:#258b6d;font-size:11px}.hero-art{position:relative;max-width:540px;width:100%;justify-self:end}.hero-art svg{width:100%;display:block}.art-tag{position:absolute;top:10%;right:0;font-size:11px;letter-spacing:.12em;color:#63818e}.topicstrip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}.topicstrip .wrap{display:flex;justify-content:space-between;gap:15px;align-items:center;min-height:69px}.topicstrip span{font-size:11px;font-weight:700;letter-spacing:.12em;color:#7d8d95}.topicstrip a{font-size:14px;font-weight:600;color:#41606f}.topicstrip a:hover{color:var(--cyan)}.section{padding:76px 0}.section.soft{background:var(--paper)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:30px}.section-head h2{font-size:34px;margin-top:10px;font-weight:550}.section-head p{margin:12px 0 0;max-width:570px;font-size:15px}.text-link{font-size:14px;font-weight:650;color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;white-space:nowrap}.solution-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}.solution-card{background:white;border:1px solid var(--line);padding:27px 27px 24px;border-radius:var(--radius);position:relative;transition:box-shadow .2s,transform .2s;display:flex;flex-direction:column;align-items:start;min-height:258px}.solution-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #1b5c6d0d;border-color:#a1c7d2}.solution-icon{width:47px;height:47px;border-radius:11px;display:grid;place-items:center;background:#edf6f8;color:var(--teal);margin-bottom:25px}.solution-icon svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.solution-card:nth-child(3n+2) .solution-icon{color:var(--blue);background:#eaf3f9}.solution-card:nth-child(3n+3) .solution-icon{color:var(--purple);background:#f2eef9}.solution-card h3{font-size:21px}.solution-card p{font-size:14px;line-height:1.6;margin:12px 0 23px}.solution-card .card-link{margin-top:auto;font-size:13px;font-weight:650;color:var(--blue);border:0;background:none;padding:0;border-bottom:1px solid #bad3dd;padding-bottom:4px}.feature-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:29px}.video-cover{min-height:300px;background:#073b50;position:relative;overflow:hidden;border-radius:var(--radius);color:white;display:flex;flex-direction:column;justify-content:space-between;padding:30px;text-align:left;border:0;width:100%}.video-cover:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 90% 100%,#06adb273,transparent 60%),repeating-linear-gradient(135deg,transparent 0,transparent 55px,#ffffff09 56px,#ffffff09 57px)}.video-cover>*{position:relative}.video-cover .eyebrow{color:#94d9d6;font-size:11px}.video-cover h3{font-size:34px;max-width:370px;line-height:1.18;font-weight:500;margin:28px 0}.video-bottom{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#a8ced7}.play{width:52px;height:52px;border:1px solid #8acbd1;border-radius:50%;display:grid;place-items:center;color:white;background:#ffffff0d;font-size:18px}.video-cover:hover .play{background:var(--cyan)}.featured-copy{padding:13px 5px;display:flex;flex-direction:column;justify-content:center;align-items:start}.pill{display:inline-flex;padding:5px 10px;border-radius:4px;background:#e5f3f1;color:#00756d;font-size:11px;font-weight:650}.featured-copy h3{font-size:28px;margin:17px 0 0;line-height:1.3}.featured-copy p{font-size:15px}.meta{font-size:12px;color:#748690;display:flex;gap:13px;flex-wrap:wrap}.featured-copy .button{margin-top:23px}.resource-list{display:grid;gap:0;border-top:1px solid var(--line)}.resource-row{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}.fileicon{width:43px;height:49px;display:grid;place-items:center;color:var(--teal);background:#eaf4f7;border-radius:6px;font-size:11px;font-weight:700}.resource-row h3{font-size:18px;margin:7px 0}.resource-row p{margin:5px 0 0;font-size:14px}.resource-category{font-size:11px;color:var(--teal);font-weight:650;letter-spacing:.06em}.resource-row .text-link{font-size:13px}.banner{border-radius:var(--radius);padding:35px 42px;background:var(--blue);color:white;display:flex;align-items:center;justify-content:space-between;gap:30px}.banner h2{font-size:28px;font-weight:500}.banner p{color:#c1e0ea;margin:10px 0 0;font-size:14px}.page-intro{background:linear-gradient(110deg,#eef7f8,#f8fafb);padding:57px 0 43px;border-bottom:1px solid var(--line)}.breadcrumb{font-size:12px;color:#65808e;margin-bottom:24px}.page-intro h1{font-size:46px;margin:15px 0;font-weight:500}.page-intro p{font-size:16px;max-width:690px;margin-bottom:5px}.toolbar{display:flex;gap:16px;align-items:center;margin-bottom:20px}.searchbox{position:relative;flex:1}.searchbox input{width:100%;border:1px solid #cbdce3;background:white;padding:14px 17px 14px 44px;border-radius:6px;font-size:14px;color:var(--ink)}.searchbox svg{width:19px;position:absolute;left:15px;top:14px;fill:none;stroke:#60828e;stroke-width:1.7}.selectlabel{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted)}select{appearance:none;background:white url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22 viewBox=%220 0 16 16%22%3E%3Cpath d=%22m4 6 4 4 4-4%22 fill=%22none%22 stroke=%22%23005f86%22/%3E%3C/svg%3E') no-repeat right 12px center;border:1px solid #cbdce3;padding:14px 37px 14px 15px;border-radius:6px;font-size:14px;max-width:220px;color:var(--ink)}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 30px}.chip{border:1px solid var(--line);background:white;border-radius:30px;padding:8px 14px;font-size:13px;color:#5d7380}.chip.active{background:var(--blue);color:white;border-color:var(--blue)}.count{font-size:13px;color:#6f838e;margin:17px 0}.empty{padding:60px 24px;text-align:center;background:#f5f9fa;border:1px dashed #b9d0da;border-radius:12px}.empty h3{font-size:22px}.empty p{font-size:14px;max-width:520px;margin:15px auto}.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}.video-card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}.video-card .video-cover{border-radius:0;min-height:260px}.video-card .video-cover h3{font-size:28px}.video-card-body{padding:25px}.video-card-body h3{font-size:22px;line-height:1.35;margin:13px 0}.video-card-body p{font-size:14px}.video-card-body .actions{display:flex;gap:18px;align-items:center;margin-top:22px}.notice{font-size:13px;color:#627c88;border-left:3px solid var(--cyan);padding:12px 17px;background:#f2f8fa;margin-top:30px;line-height:1.7}.intro-card{border:1px solid var(--line);border-radius:12px;padding:28px;margin-top:25px}.intro-card h3{font-size:22px}.intro-card p{font-size:14px}.intro-card ul{font-size:14px;color:var(--muted);line-height:1.9;padding-left:20px}footer{background:#f0f5f7;padding:45px 0 0;border-top:1px solid var(--line)}.footer-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:45px;padding-bottom:35px;align-items:start}.footer-grid p{font-size:13px;margin:0;max-width:280px}.footer-grid>div{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:12px;color:#557482}.footer-brand{font-size:23px}.legal{display:flex;justify-content:space-between;gap:35px;border-top:1px solid #d5e1e5;padding:20px 0;color:#778d97;font-size:11px;line-height:1.6}.legal span:last-child{max-width:700px;text-align:right}dialog{border:1px solid var(--line);border-radius:16px;width:min(850px,calc(100% - 32px));padding:25px;max-height:90vh;box-shadow:0 25px 100px #001d4070;color:var(--ink)}dialog::backdrop{background:#082d42ad;backdrop-filter:blur(4px)}.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.icon-button{border:1px solid var(--line);background:white;border-radius:50%;width:35px;height:35px;color:var(--blue)}dialog h2{font-size:30px;margin:15px 0}dialog p,dialog li{font-size:15px;color:var(--muted);line-height:1.8}.video-frame{aspect-ratio:16/9;width:100%;border:0;background:#072d42;display:block;border-radius:8px}.dialog-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;border-radius:6px;padding:13px 22px;font-size:14px;z-index:30;display:none}.skip{position:fixed;top:-100px;background:var(--blue);color:white;padding:15px;z-index:100}.skip:focus{top:0}.loading{padding:90px 0}
+@media(min-width:1600px){.hero-grid{min-height:610px}}
+@media(max-width:1050px){.wrap{width:calc(100% - 48px)}.navcta{display:none}nav{gap:23px}.hero-grid{gap:15px}.hero h1{font-size:45px}.solution-card{padding:23px}.topicstrip span{display:none}.hero-art{align-self:center}.footer-grid{gap:22px}.hero-grid{min-height:520px}}
+@media(max-width:720px){.wrap{width:calc(100% - 36px)}.utility{font-size:10px}.utility a{font-size:12px}.navrow{height:80px;flex-wrap:wrap}.brand{font-size:23px}.menu-toggle{display:flex;align-items:center;gap:10px;background:white;border:1px solid var(--line);padding:9px 12px;border-radius:5px;color:var(--blue);font-size:13px}nav{display:none;position:absolute;top:80px;left:0;right:0;background:white;padding:14px 20px 22px;box-shadow:0 10px 20px #04334913;border-bottom:3px solid var(--teal)}nav.open{display:grid;gap:0}nav a{padding:13px 0}nav a.active:after{display:none}.hero-grid{grid-template-columns:1fr;padding-top:42px;padding-bottom:22px;gap:0}.hero h1{font-size:43px;max-width:560px}.hero p{font-size:16px}.hero-art{max-width:440px;justify-self:center;margin-top:15px}.hero-actions{flex-wrap:wrap}.hero-note{margin-top:18px}.topicstrip .wrap{justify-content:start;overflow:auto;gap:26px;min-height:59px;scrollbar-width:none}.topicstrip a{font-size:12px;white-space:nowrap}.section{padding:48px 0}.section-head{align-items:start;gap:18px}.section-head h2{font-size:28px}.section-head .text-link{font-size:12px;margin-top:7px}.solution-grid{grid-template-columns:1fr 1fr;gap:13px}.solution-card{padding:20px;min-height:245px}.solution-icon{margin-bottom:20px}.solution-card h3{font-size:19px}.solution-card p{font-size:13px}.feature-grid{grid-template-columns:1fr;gap:15px}.featured-copy{padding:15px 0}.video-cover h3{font-size:29px}.resource-row{grid-template-columns:38px 1fr;gap:15px}.resource-row>.text-link{grid-column:2;justify-self:start;margin-top:3px}.fileicon{width:35px;height:42px}.resource-row h3{font-size:17px}.banner{padding:28px;display:block}.banner h2{font-size:25px}.banner .button{margin-top:25px}.page-intro{padding:35px 0}.page-intro h1{font-size:36px}.toolbar{flex-direction:column;align-items:stretch}.selectlabel{justify-content:space-between}.selectlabel select{flex:1;max-width:none}.video-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr;gap:25px}.footer-grid>div{gap:16px}.legal{display:block}.legal span{display:block}.legal span:last-child{text-align:left;margin-top:9px}.art-tag{right:8px;top:12%;font-size:9px}dialog{padding:20px}dialog h2{font-size:25px}}
+@media(max-width:390px){.solution-grid{grid-template-columns:1fr}.hero h1{font-size:37px}.utility .wrap>span{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+  
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="utility"><div class="wrap"><span>COMUNIDAD TÉCNICA · VCF / VVF</span><a href="site/admin/">Modo Admin <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="10" width="12" height="10" rx="2"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg></a></div></div>
+<header class="header"><div class="wrap navrow">
+ <a class="brand" href="#/inicio" aria-label="VCFSTACK, inicio"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span><span>VCF<span class="brandlight">STACK</span><small>PRIVATE CLOUD KNOWLEDGE</small></span></a>
+ <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation">Menú <span>☰</span></button>
+ <nav id="navigation" aria-label="Principal"><a href="#/inicio" data-route="inicio">Inicio</a><a href="#/soluciones" data-route="soluciones">Soluciones VCF 9</a><a href="#/webinars" data-route="webinars">Webinars</a><a href="#/biblioteca" data-route="biblioteca">Biblioteca técnica</a></nav>
+ <a class="button small navcta" href="#/biblioteca">Explorar recursos</a>
+</div><div class="spectrum"></div></header>
+<main id="main" tabindex="-1"><div class="loading wrap">Preparando tu biblioteca…</div></main>
+<footer><div class="wrap footer-grid"><a class="brand footer-brand" href="#/inicio"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span><span>VCF<span class="brandlight">STACK</span><small>CONOCIMIENTO QUE CONECTA</small></span></a><p>Un espacio para aprender, compartir y construir mejores nubes privadas.</p><div><a href="#/soluciones">Soluciones</a><a href="#/webinars">Webinars</a><a href="#/biblioteca">Biblioteca técnica</a><a href="site/admin/">Administrar contenido</a></div></div><div class="wrap legal"><span>© <span id="year"></span> VCFSTACK</span><span>Portal independiente. VMware y sus marcas pertenecen a sus respectivos titulares. No es un sitio oficial de Broadcom.</span></div></footer>
+<dialog id="detail" aria-labelledby="dialog-title"><div class="dialog-head"><span class="eyebrow">VCFSTACK · EXPLORA</span><button class="icon-button" id="close-dialog" aria-label="Cerrar ventana">✕</button></div><div id="dialog-content"></div></dialog>
+<div class="toast" role="status" id="toast"></div>
+<script>const main = document.querySelector('main');
+const dialog = document.querySelector('#detail');
+let data, activeCategory = 'Todos', query = '', resourceType = 'Todos';
+const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const normalize = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const safeUrl = value => { try { const u=new URL(value,location.href); return ['https:','http:'].includes(u.protocol) && (u.protocol==='https:' || u.origin===location.origin) ? u.href : ''; } catch { return ''; } };
+const external = (url,label,cls='text-link') => safeUrl(url) ? `<a class="${cls}" href="${esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : '';
+const icons = {
+ operations:'<path d="M3 18h18M5 14V9m5 5V5m5 9v-3m5 3V3"/>',
+ automation:'<path d="m13 2-8 12h6l-1 8 9-13h-6z"/>',
+ nsx:'<rect x="8" y="3" width="8" height="7" rx="2"/><rect x="2" y="16" width="7" height="5" rx="1"/><rect x="15" y="16" width="7" height="5" rx="1"/><path d="M12 10v3H5v3m7-3h7v3"/>',
+ vsan:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 4 16 4 16 0V5M4 12v7c0 4 16 4 16 0v-7"/>',
+ vks:'<path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/>',
+ ai:'<rect x="5" y="5" width="14" height="14" rx="4"/><path d="M9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4M9 9h6v6H9z"/>'
+};
+function icon(id){return `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[id]||icons.operations}</svg>`;}
+function artwork(){return `<div class="hero-art"><span class="art-tag">UNA BASE. MUCHAS POSIBILIDADES.</span><svg viewBox="0 0 560 480" role="img" aria-label="Ilustración conceptual de una plataforma de nube privada, con aplicaciones, automatización e infraestructura en capas"><defs><linearGradient id="layer" x2="1" y2="1"><stop stop-color="#009db7"/><stop offset="1" stop-color="#006d85"/></linearGradient><linearGradient id="base" x2="0" y2="1"><stop stop-color="#006487"/><stop offset="1" stop-color="#073952"/></linearGradient><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#bed6de"/></pattern></defs><ellipse cx="290" cy="393" rx="214" ry="45" fill="#e5f0f3"/><rect x="40" y="60" width="480" height="340" fill="url(#dots)" opacity=".7"/><path d="M88 340 286 242 485 340 286 438Z" fill="#dcebef"/><path d="M88 316 286 218 485 316 286 414Z" fill="url(#base)"/><path d="M88 316v20l198 98v-20Zm198 98 199-98v20l-199 98Z" fill="#0a526e"/><path d="M111 276 286 190 461 276 286 362Z" fill="url(#layer)"/><path d="M111 276v18l175 86v-18Zm175 86 175-86v18l-175 86Z" fill="#007e93"/><path d="M135 239 286 165 437 239 286 314Z" fill="#fff" stroke="#bdd8e0"/><path d="M135 239v15l151 75v-15Zm151 75 151-75v15l-151 75Z" fill="#e3f0f3"/><g fill="none" stroke="#9bc7d3" stroke-dasharray="4 5"><path d="M160 153v62m126-88v65m127-40v65M74 243h45m325 0h46"/></g><g transform="translate(115 95)"><rect width="91" height="72" rx="13" fill="white" stroke="#c8dfe6"/><rect x="13" y="14" width="25" height="23" rx="5" fill="#e4f4f5"/><path d="M19 31V20h13v11M19 25h13" stroke="#008a9b" fill="none"/><text x="13" y="56" fill="#2e5c6e" font-family="Arial,sans-serif" font-size="11">Aplicaciones</text></g><g transform="translate(241 60)"><rect width="91" height="72" rx="13" fill="#005f86"/><path d="m48 13-13 22h13l-5 15 18-24H47z" fill="#76ddcc"/><text x="10" y="61" fill="white" font-family="Arial,sans-serif" font-size="10">Automatización</text></g><g transform="translate(368 94)"><rect width="91" height="72" rx="13" fill="white" stroke="#c8dfe6"/><path d="m27 13 14 5v12c0 10-14 15-14 15S13 40 13 30V18Z" fill="#edf6e8" stroke="#66ad3c"/><path d="m19 29 6 6 10-12" fill="none" stroke="#66ad3c"/><text x="12" y="60" fill="#2e5c6e" font-family="Arial,sans-serif" font-size="11">Seguridad</text></g><text x="260" y="248" fill="#005f86" font-family="Arial,sans-serif" font-weight="bold" font-size="30" transform="rotate(-1 260 248)">VCF</text><text x="254" y="295" fill="white" font-family="Arial,sans-serif" font-size="11">PRIVATE CLOUD</text><g><rect x="346" y="368" width="142" height="36" rx="18" fill="white" stroke="#c4dde4"/><circle cx="366" cy="386" r="5" fill="#6bbd3c"/><text x="379" y="390" fill="#3f6778" font-family="Arial,sans-serif" font-size="11">Diseña · Opera · Evoluciona</text></g></svg></div>`;}
+const date = value => value ? new Intl.DateTimeFormat('es',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T12:00:00Z')) : 'Fecha no publicada';
+function intro(title,desc,label){return `<section class="page-intro"><div class="wrap"><div class="breadcrumb"><a href="#/inicio">Inicio</a> / ${esc(title)}</div><span class="eyebrow">${esc(label)}</span><h1>${esc(title)}</h1><p>${esc(desc)}</p></div></section>`;}
+function solutionCard(s){return `<article class="solution-card"><div class="solution-icon">${icon(s.icon)}</div><h3>${esc(s.title)}</h3><p>${esc(s.description)}</p><button class="card-link" data-solution="${esc(s.id)}">Conocer la solución</button></article>`;}
+function videoCover(v){return `<button class="video-cover" data-video="${esc(v.id)}" aria-label="Reproducir ${esc(v.title)}"><span class="eyebrow">${esc(v.type)} · ${esc(v.category)}</span><h3>${esc(v.coverTitle||v.title)}</h3><span class="video-bottom"><span>${esc(v.speaker)} · ${esc(v.language)}</span><span class="play" aria-hidden="true">▶</span></span></button>`;}
+function resourceRow(r){return `<article class="resource-row"><span class="fileicon" aria-hidden="true">${esc(r.type==='Documento'?'DOC':r.type==='Guía'?'GUÍA':'WEB')}</span><div><span class="resource-category">${esc(r.category)} · ${esc(r.type)}</span><h3>${esc(r.title)}</h3><p>${esc(r.description)}</p></div>${external(r.url,r.download?'Descargar material':'Consultar recurso')}</article>`;}
+function homepage(){const v=data.webinars.find(x=>x.published);return `<section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">VCFSTACK · APRENDE. COMPARTE. EVOLUCIONA.</span><h1>${esc(data.site.heroTitle)}<br><em>${esc(data.site.heroAccent)}</em></h1><p>${esc(data.site.description)}</p><div class="hero-actions"><a class="button" href="#/soluciones">Explorar VCF 9</a><a class="button outline" href="#/webinars">Ver webinars y videos</a></div><div class="hero-note"><span aria-hidden="true">✓</span>Documentación, experiencias y aprendizaje en un solo lugar.</div></div>${artwork()}</div></section><div class="topicstrip"><div class="wrap"><span>EXPLORA EL STACK</span>${data.solutions.map(s=>`<a href="#/soluciones/${esc(s.id)}">${esc(s.shortTitle||s.title)}</a>`).join('')}</div></div><section class="section soft"><div class="wrap"><div class="section-head"><div><span class="eyebrow">CONOCE LAS SOLUCIONES</span><h2>Una nube privada. Todo un ecosistema.</h2><p>Encuentra el punto de partida para cada reto de tu plataforma.</p></div><a class="text-link" href="#/soluciones">Ver soluciones</a></div><div class="solution-grid">${data.solutions.map(solutionCard).join('')}</div></div></section>${v?`<section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">APRENDE EN VIDEO</span><h2>Del concepto a la práctica.</h2></div><a class="text-link" href="#/webinars">Ver biblioteca de videos</a></div><div class="feature-grid">${videoCover(v)}<div class="featured-copy"><span class="pill">${esc(v.type)} destacada</span><h3>${esc(v.title)}</h3><p>${esc(v.description)}</p><div class="meta"><span>${esc(v.speaker)}</span><span>${esc(v.language)}</span></div><button class="button" data-video="${esc(v.id)}">Reproducir video</button></div></div></div></section>`:''}<section class="section soft"><div class="wrap"><div class="section-head"><div><span class="eyebrow">BIBLIOTECA TÉCNICA</span><h2>Recursos para tu siguiente paso.</h2><p>Guías y documentación oficial para profundizar con criterio.</p></div><a class="text-link" href="#/biblioteca">Explorar biblioteca</a></div><div class="resource-list">${data.resources.filter(r=>r.featured).slice(0,3).map(resourceRow).join('')}</div></div></section><section class="section"><div class="wrap"><div class="banner"><div><h2>El conocimiento se construye compartiendo.</h2><p>Descubre las soluciones, consulta sus fuentes y lleva lo aprendido a tu entorno.</p></div><a class="button light" href="#/biblioteca">Encuentra tu próximo recurso</a></div></div></section>`;}
+function toolbar(placeholder,types=[]){return `<div class="toolbar"><label class="searchbox"><span hidden>Buscar contenido</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="${esc(placeholder)}" value="${esc(query)}"></label>${types.length?`<label class="selectlabel">Tipo<select id="type-filter">${['Todos',...types].map(t=>`<option ${resourceType===t?'selected':''}>${esc(t)}</option>`).join('')}</select></label>`:''}</div><div class="filters" aria-label="Filtrar por solución">${['Todos',...data.solutions.map(s=>s.shortTitle||s.title)].map(c=>`<button class="chip ${activeCategory===c?'active':''}" data-category="${esc(c)}" aria-pressed="${activeCategory===c}">${esc(c)}</button>`).join('')}</div><p class="count" id="result-count" role="status"></p><div id="results"></div>`;}
+function solutions(){return intro('Soluciones VCF 9','Conoce las capacidades de la plataforma y encuentra documentación para llevarlas a la práctica.','EXPLORA EL ECOSISTEMA')+`<section class="section"><div class="wrap"><div class="solution-grid">${data.solutions.map(solutionCard).join('')}</div><div class="notice">Las capacidades y los derechos de uso dependen de la versión y del licenciamiento contratado. Consulta siempre las matrices y la documentación de tu versión.</div></div></section>`;}
+function webinars(){return intro('Webinars y videos','Sesiones, demostraciones y conversaciones para profundizar en VMware Cloud Foundation.','APRENDIZAJE A TU RITMO')+`<section class="section"><div class="wrap">${toolbar('Buscar por tema, título o ponente…',[...new Set(data.webinars.filter(v=>v.published).map(v=>v.type))])}<div class="notice">La colección inicial contiene videos oficiales de VMware by Broadcom. Los webinars propios se incorporarán cuando sus grabaciones y materiales estén disponibles.</div></div></section>`;}
+function library(){return intro('Biblioteca técnica','Documentación, guías y referencias para diseñar, operar y evolucionar tu nube privada.','DEL CONOCIMIENTO A LA IMPLEMENTACIÓN')+`<section class="section"><div class="wrap">${toolbar('Buscar guías, arquitecturas o procedimientos…',[...new Set(data.resources.map(r=>r.type))])}</div></section>`;}
+function filtered(items){return items.filter(r=>(activeCategory==='Todos'||r.category===activeCategory)&&(resourceType==='Todos'||r.type===resourceType)&&normalize([r.title,r.description,r.speaker,r.category].join(' ')).includes(normalize(query)));}
+function refreshResults(){const target=document.querySelector('#results');if(!target)return;const route=location.hash.split('/')[1];const items=filtered(route==='webinars'?data.webinars.filter(v=>v.published):data.resources);document.querySelector('#result-count').textContent=`${items.length} ${items.length===1?'recurso encontrado':'recursos encontrados'}`;target.className=route==='webinars'?'video-grid':'resource-list';target.innerHTML=items.length?items.map(r=>route==='webinars'?`<article class="video-card">${videoCover(r)}<div class="video-card-body"><span class="pill">${esc(r.type)}</span><h3>${esc(r.title)}</h3><div class="meta"><span>${date(r.date)}</span><span>${esc(r.speaker)}</span></div><p>${esc(r.description)}</p><div class="actions"><button class="button small" data-video="${esc(r.id)}">Ver grabación</button>${r.material?external(r.material,'Material de apoyo'):''}</div></div></article>`:resourceRow(r)).join(''):`<div class="empty" style="grid-column:1/-1"><h3>No encontramos coincidencias.</h3><p>Prueba con otro término o restablece los filtros para explorar toda la colección.</p><button class="button outline" id="reset-filters">Restablecer filtros</button></div>`;}
+function embed(url){try{const u=new URL(url);if(u.protocol!=='https:')return '';if(['www.youtube.com','youtube.com','youtu.be','www.youtube-nocookie.com'].includes(u.hostname)){const id=u.hostname==='youtu.be'?u.pathname.slice(1):u.searchParams.get('v')||u.pathname.split('/').pop();return /^[\w-]{11}$/.test(id)?`https://www.youtube-nocookie.com/embed/${id}?autoplay=1`:'';}if(u.hostname==='players.brightcove.net'&&/^\/\d+\/[\w-]+\/index\.html$/.test(u.pathname)&&/^\d+$/.test(u.searchParams.get('videoId')||''))return u.href;return '';}catch{return '';}}
+function openVideo(id){const v=data.webinars.find(x=>x.id===id&&x.published);if(!v)return;const src=embed(v.url);document.querySelector('#dialog-content').innerHTML=`<h2 id="dialog-title">${esc(v.title)}</h2><p>${esc(v.description)}</p>${src?`<iframe class="video-frame" src="${esc(src)}" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:''}<p class="meta">${esc(v.speaker)} · ${esc(v.language)} · ${date(v.date)}</p><div class="dialog-actions">${external(v.url,'Abrir video en su plataforma','button outline')}${v.material?external(v.material,'Consultar material','button outline'):''}</div><p class="meta">La reproducción conecta con la plataforma externa que aloja el video.</p>`;dialog.showModal();}
+function openSolution(id){const s=data.solutions.find(x=>x.id===id);if(!s)return;document.querySelector('#dialog-content').innerHTML=`<div class="solution-icon">${icon(s.icon)}</div><h2 id="dialog-title">${esc(s.title)}</h2><p>${esc(s.description)}</p><div class="intro-card"><h3>¿Por dónde empezar?</h3><ul>${s.topics.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div><div class="dialog-actions">${external(s.url,'Consultar sitio oficial','button')}<button class="button outline" data-library="${esc(s.shortTitle||s.title)}">Ver recursos relacionados</button></div>`;dialog.showModal();}
+function closeDialog(){dialog.close();document.querySelector('#dialog-content').innerHTML='';}
+function render(){const [,,...rest]=location.hash.split('/');let route=location.hash.split('/')[1]||'inicio';if(!['inicio','soluciones','webinars','biblioteca'].includes(route))route='inicio';query='';resourceType='Todos';activeCategory='Todos';main.innerHTML=({inicio:homepage,soluciones:solutions,webinars,biblioteca:library})[route]();document.querySelectorAll('[data-route]').forEach(a=>{a.classList.toggle('active',a.dataset.route===route);if(a.dataset.route===route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});document.title=({inicio:'Conocimiento para tu nube privada',soluciones:'Soluciones VCF 9',webinars:'Webinars y videos',biblioteca:'Biblioteca técnica'})[route]+' · VCFSTACK';document.querySelector('nav').classList.remove('open');document.querySelector('.menu-toggle').setAttribute('aria-expanded','false');refreshResults();window.scrollTo(0,0);if(route==='soluciones'&&rest[0])openSolution(decodeURIComponent(rest[0]));}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.solution)openSolution(b.dataset.solution);if(b.dataset.video)openVideo(b.dataset.video);if(b.dataset.category){activeCategory=b.dataset.category;document.querySelectorAll('[data-category]').forEach(x=>{x.classList.toggle('active',x.dataset.category===activeCategory);x.setAttribute('aria-pressed',String(x.dataset.category===activeCategory));});refreshResults();}if(b.dataset.library){const cat=b.dataset.library;closeDialog();location.hash='#/biblioteca';setTimeout(()=>{activeCategory=cat;document.querySelector(`[data-category="${CSS.escape(cat)}"]`)?.click();},0);}if(b.id==='reset-filters'){query='';resourceType='Todos';activeCategory='Todos';document.querySelector('#search').value='';document.querySelector('#type-filter').value='Todos';document.querySelector('[data-category="Todos"]').click();}});
+document.addEventListener('input',e=>{if(e.target.id==='search'){query=e.target.value;refreshResults();}});document.addEventListener('change',e=>{if(e.target.id==='type-filter'){resourceType=e.target.value;refreshResults();}});
+document.querySelector('#close-dialog').addEventListener('click',closeDialog);dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDialog();}});dialog.addEventListener('close',()=>document.querySelector('#dialog-content').innerHTML='');
+document.querySelector('.menu-toggle').addEventListener('click',e=>{const open=document.querySelector('nav').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',String(open));});window.addEventListener('hashchange',()=>{if(dialog.open)closeDialog();if(data)render();});document.querySelector('#year').textContent=new Date().getFullYear();
+Promise.resolve({ok:true,json:async()=>({
+  "site": {
+    "heroTitle": "Conocimiento para tu",
+    "heroAccent": "nube privada.",
+    "description": "Explora el ecosistema VCF 9. Aprende con videos, encuentra documentación técnica y conecta las ideas con tu próxima implementación."
+  },
+  "solutions": [
+    {
+      "id": "operations",
+      "title": "VCF Operations",
+      "shortTitle": "Operations",
+      "icon": "operations",
+      "description": "Visibilidad de salud, rendimiento y capacidad para tomar mejores decisiones operativas.",
+      "topics": [
+        "Salud y rendimiento de la plataforma",
+        "Capacidad y optimización de recursos",
+        "Alertas, dashboards y operación diaria"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vcf-operations"
+    },
+    {
+      "id": "automation",
+      "title": "VCF Automation",
+      "shortTitle": "Automation",
+      "icon": "automation",
+      "description": "Aprovisionamiento y consumo de servicios de nube privada con políticas y gobierno.",
+      "topics": [
+        "Catálogo de servicios y autoservicio",
+        "Organizaciones, proyectos y políticas",
+        "Orquestación y ciclo de vida de cargas"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vcf-automation"
+    },
+    {
+      "id": "nsx",
+      "title": "VMware NSX",
+      "shortTitle": "NSX",
+      "icon": "nsx",
+      "description": "Redes y seguridad definidas por software para conectar y proteger las cargas de trabajo.",
+      "topics": [
+        "Diseño de conectividad y segmentación",
+        "Políticas de red y seguridad",
+        "Validación de flujos y dependencias"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/nsx"
+    },
+    {
+      "id": "vsan",
+      "title": "VMware vSAN",
+      "shortTitle": "vSAN",
+      "icon": "vsan",
+      "description": "Almacenamiento definido por software integrado con la plataforma de virtualización.",
+      "topics": [
+        "Arquitecturas y compatibilidad",
+        "Políticas de almacenamiento y disponibilidad",
+        "Salud, capacidad y mantenimiento"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vsan"
+    },
+    {
+      "id": "vks",
+      "title": "vSphere Kubernetes Service",
+      "shortTitle": "VKS",
+      "icon": "vks",
+      "description": "Una base Kubernetes integrada con vSphere para aplicaciones y servicios modernos.",
+      "topics": [
+        "Supervisor y namespaces",
+        "Clústeres Kubernetes y conectividad",
+        "Versiones, disponibilidad y ciclo de vida"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vsphere-kubernetes-service"
+    },
+    {
+      "id": "private-ai",
+      "title": "VCF Private AI Services",
+      "shortTitle": "Private AI",
+      "icon": "ai",
+      "description": "Modelos, conocimiento y agentes de IA próximos a los datos de tu organización.",
+      "topics": [
+        "Model Runtime y endpoints",
+        "Agent Builder y búsqueda documental",
+        "Integración MCP y gobierno de herramientas"
+      ],
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vcf-private-ai-services"
+    }
+  ],
+  "webinars": [
+    {
+      "id": "mcp-governance",
+      "title": "MCP con gobierno: conecta tus agentes con herramientas",
+      "coverTitle": "Agentes conectados. Herramientas bajo control.",
+      "description": "Demostración oficial de la integración de agentes de IA con herramientas internas y externas mediante MCP en VCF Private AI Services. Audio en el idioma original.",
+      "category": "Private AI",
+      "type": "Demostración",
+      "date": null,
+      "speaker": "VMware by Broadcom",
+      "language": "Inglés",
+      "url": "https://players.brightcove.net/6415665063001/83iWkhhmz_default/index.html?videoId=6392319601112",
+      "material": "https://www.vmware.com/products/cloud-infrastructure/vcf-private-ai-services",
+      "published": true
+    },
+    {
+      "id": "private-ai-overview",
+      "title": "Por qué Private AI: privacidad, control y elección",
+      "coverTitle": "La inteligencia, cerca de tus datos.",
+      "description": "Video oficial introductorio sobre el valor de Private AI para las organizaciones. Consulta la página del fabricante para ampliar la información.",
+      "category": "Private AI",
+      "type": "Video introductorio",
+      "date": null,
+      "speaker": "VMware by Broadcom",
+      "language": "Inglés",
+      "url": "https://players.brightcove.net/6415665063001/83iWkhhmz_default/index.html?videoId=6394047472112",
+      "material": "https://www.vmware.com/products/cloud-infrastructure/vcf-private-ai-services",
+      "published": true
+    }
+  ],
+  "resources": [
+    {
+      "id": "vcf-docs",
+      "title": "Documentación de VMware Cloud Foundation",
+      "description": "Accede a la documentación del fabricante y selecciona la versión correspondiente a tu plataforma.",
+      "category": "General",
+      "type": "Documentación",
+      "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vcf.html",
+      "featured": true,
+      "download": false
+    },
+    {
+      "id": "private-ai-net",
+      "title": "Diseño de red para Private AI Services",
+      "description": "Comprende el papel de Supervisor y las alternativas de conectividad para desplegar servicios de IA.",
+      "category": "Private AI",
+      "type": "Arquitectura",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/06/11/deploying-vmware-cloud-foundation-private-ai-services-navigating-supervisor-networking-stack/",
+      "featured": true,
+      "download": false
+    },
+    {
+      "id": "hardening",
+      "title": "Guías de seguridad y cumplimiento VCF",
+      "description": "Referencias oficiales para fortalecer la configuración y documentar las decisiones de seguridad.",
+      "category": "NSX",
+      "type": "Guía",
+      "url": "https://github.com/vmware/vcf-security-and-compliance-guidelines",
+      "featured": true,
+      "download": false
+    },
+    {
+      "id": "pais-activation",
+      "title": "Activación de Private AI Services",
+      "description": "Descripción y demostración del proceso de activación de los servicios de modelos, indexación y agentes.",
+      "category": "Private AI",
+      "type": "Procedimiento",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/01/15/activate-vcf-private-ai-services/",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "compatibility",
+      "title": "Guía de compatibilidad Broadcom",
+      "description": "Consulta compatibilidad de servidores y componentes antes de planificar un cambio.",
+      "category": "General",
+      "type": "Herramienta",
+      "url": "https://compatibilityguide.broadcom.com/",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "operations-sizing",
+      "title": "Dimensionamiento de VCF Operations 9.0",
+      "description": "Guía de sizing para la versión 9.0. Confirma los requisitos específicos si trabajas con otra versión.",
+      "category": "Operations",
+      "type": "Guía",
+      "url": "https://knowledge.broadcom.com/external/article/397782/vcf-operations-90-sizing-guidelines.html",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "automation-ds",
+      "title": "Ficha técnica de VCF Automation",
+      "description": "Capacidades y opciones de automatización de la nube privada descritas por el fabricante.",
+      "category": "Automation",
+      "type": "Documento",
+      "url": "https://www.vmware.com/docs/vcf-automation-datasheet",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "vsan-docs",
+      "title": "Documentación de VMware vSAN",
+      "description": "Referencia de producto para explorar arquitectura, operaciones y políticas de almacenamiento.",
+      "category": "vSAN",
+      "type": "Documentación",
+      "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsan.html",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "vks-api",
+      "title": "API de gestión de Supervisor",
+      "description": "Referencia de la API para consultar y configurar el plano de control de Supervisor.",
+      "category": "VKS",
+      "type": "Documentación",
+      "url": "https://developer.broadcom.com/xapis/vsphere-automation-api/latest/data-structures/Vcenter%20NamespaceManagement%20Supervisors%20ControlPlane/",
+      "featured": false,
+      "download": false
+    },
+    {
+      "id": "pais-api",
+      "title": "API de Private AI Services",
+      "description": "Referencia para agentes, bases de conocimiento, modelos y herramientas MCP.",
+      "category": "Private AI",
+      "type": "Documentación",
+      "url": "https://developer.broadcom.com/xapis/vmware-private-ai-service-api/latest/operation-index/",
+      "featured": false,
+      "download": false
+    }
+  ]
+}
+)}).then(r=>{if(!r.ok)throw Error('No se pudo cargar el contenido');return r.json();}).then(json=>{data=json;render();}).catch(()=>{main.innerHTML='<div class="wrap section"><h1>No pudimos cargar el contenido.</h1><p>Comprueba tu conexión y vuelve a intentarlo.</p><button class="button" onclick="location.reload()">Reintentar</button></div>';});
+
+document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus();});
+</script></body></html>
