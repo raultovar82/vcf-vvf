@@ -116,6 +116,16 @@
   ],
   "resources": [
     {
+      "id": "hyperarmor-vcf-9-1-2",
+      "title": "VMware HyperArmor: beneficios y despliegue para VCF 9.1.2",
+      "description": "Primera publicación de VCFSTACK: defensa del hipervisor, arquitectura conceptual y guía de adopción por fases con fuentes oficiales.",
+      "category": "Seguridad",
+      "type": "Publicación",
+      "url": "publicaciones/hyperarmor-vcf-9-1-2/",
+      "featured": true,
+      "download": false
+    },
+    {
       "id": "vcf-docs",
       "title": "Documentación de VMware Cloud Foundation",
       "description": "Accede a la documentación del fabricante y selecciona la versión correspondiente a tu plataforma.",

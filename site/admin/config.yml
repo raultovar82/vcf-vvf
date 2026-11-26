@@ -47,7 +47,7 @@ collections:
               - {name: title, label: Título, widget: string}
               - {name: coverTitle, label: Texto en portada del video, widget: string}
               - {name: description, label: Descripción, widget: text}
-              - {name: category, label: Solución, widget: select, options: [General, Operations, Automation, NSX, vSAN, VKS, Private AI]}
+              - {name: category, label: Solución, widget: select, options: [General, Seguridad, Operations, Automation, NSX, vSAN, VKS, Private AI]}
               - {name: type, label: Tipo, widget: select, options: [Webinar, Demostración, Video introductorio]}
               - {name: date, label: Fecha de la sesión, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD, required: false}
               - {name: speaker, label: Ponente u organización, widget: string}
@@ -63,8 +63,8 @@ collections:
               - {name: id, label: Identificador único, widget: string, pattern: ['^[a-z0-9-]+$', 'Usa minúsculas, números y guiones.']}
               - {name: title, label: Título, widget: string}
               - {name: description, label: Descripción, widget: text}
-              - {name: category, label: Solución, widget: select, options: [General, Operations, Automation, NSX, vSAN, VKS, Private AI]}
-              - {name: type, label: Tipo de recurso, widget: select, options: [Guía, Arquitectura, Procedimiento, Documentación, Documento, Herramienta]}
+              - {name: category, label: Solución, widget: select, options: [General, Seguridad, Operations, Automation, NSX, vSAN, VKS, Private AI]}
+              - {name: type, label: Tipo de recurso, widget: select, options: [Publicación, Guía, Arquitectura, Procedimiento, Documentación, Documento, Herramienta]}
               - {name: url, label: Enlace o archivo, widget: file, media_folder: /site/uploads, public_folder: /vcf-vvf/uploads}
               - {name: featured, label: Destacado en Inicio, widget: boolean, default: false}
               - {name: download, label: Mostrar como material descargable, widget: boolean, default: false}
