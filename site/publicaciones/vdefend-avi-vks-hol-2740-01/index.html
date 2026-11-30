@@ -29,6 +29,12 @@
 <section id="waf"><h2>Inspección HTTP con Avi WAF</h2>
 <p>Una vez publicada la aplicación, me interesa saber qué está viendo el WAF. Con <strong>WAF Analytics</strong> se pueden revisar los eventos de las políticas y entender por qué una solicitud legítima disparó una alerta. Eso da una base para ajustar la política antes de llevarla a más aplicaciones.</p><p>Vincularía la política WAF al servicio virtual que publica la API, según lo que admita la integración. Además, la API debe seguir comprobando quién hace cada petición y qué permisos tiene. Usaría TLS para proteger la conexión y dejaría la validación de tokens o mTLS en la capa que corresponda al diseño.</p></section>
 <section id="escenario"><h2>Cómo encajan los controles en una aplicación</h2>
+<figure style="margin: 0 0 1.5rem">
+  <a href="arquitectura-api-vks.webp" aria-label="Abrir la infografía a tamaño completo">
+    <img src="arquitectura-api-vks.webp" width="1536" height="1024" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 12px" alt="Flujo HTTPS de una API en VKS con Avi y ejemplo de microsegmentación con vDefend">
+  </a>
+  <figcaption>Publicación de una API en VKS e interacciones permitidas y bloqueadas dentro del entorno.</figcaption>
+</figure>
 <div class="table-scroll"><table class="article-table"><thead><tr><th>Flujo</th><th>Control</th><th>Resultado buscado</th></tr></thead><tbody>
 <tr><td>Usuario → API en VKS</td><td>Avi, WAF, Gateway y HTTPRoute</td><td>Inspeccionar HTTP y entregar la solicitud al servicio previsto.</td></tr>
 <tr><td>API → otros servicios en VKS</td><td>Políticas de vDefend con Antrea Express</td><td>Permitir las dependencias requeridas y limitar el movimiento lateral.</td></tr>
