@@ -26,7 +26,7 @@
       <a href="#beneficios">Beneficios</a>
       <a href="#casos">Casos de uso</a>
       <a href="#piloto">Primer piloto</a>
-      <a href="#fuentes">Fuentes</a>
+
       <button class="button outline article-print" id="print-article">Guardar como PDF</button>
     </aside>
     <article class="article-body">
@@ -34,7 +34,7 @@
 
       <section id="quickstart">
         <h2>Qué cambia en VCF 9.1.2</h2>
-        <p><strong>AI Infrastructure Quickstart</strong> llegó a disponibilidad general en VCF 9.1.2. Es un flujo guiado en vCenter que configura un clúster con hosts GPU compatibles, activa vSphere Supervisor y prepara un clúster de vSphere Kubernetes Service (VKS). En el flujo documentado por Broadcom se instalan componentes de NVIDIA, incluido Run:ai. Para entornos desconectados, el flujo contempla un registro de contenedores propio. <a href="#fuente-quickstart">[1]</a></p>
+        <p><strong><a href="https://blogs.vmware.com/cloud-foundation/2026/11/24/automate-day-0-ai-deployment-with-ai-infrastructure-quickstart-in-vcf-9-1-2/">AI Infrastructure Quickstart</a></strong> llegó a disponibilidad general en VCF 9.1.2. Es un flujo guiado en vCenter que configura un clúster con hosts GPU compatibles, activa vSphere Supervisor y prepara un clúster de vSphere Kubernetes Service (VKS). En el flujo documentado por Broadcom se instalan componentes de NVIDIA, incluido Run:ai. Para entornos desconectados, el flujo contempla un registro de contenedores propio.</p>
         <p>El flujo deja preparada la infraestructura. Para llevar un asistente a producción todavía hay que definir sus fuentes de datos, permisos, métricas, capacidad y operación. También conviene validar la compatibilidad de GPU y red, los requisitos del balanceador y los derechos de los componentes de NVIDIA que requiera el diseño.</p>
       </section>
 
@@ -42,11 +42,11 @@
         <h2>Arquitectura de un asistente documental</h2>
         <figure>
           <a href="arquitectura-private-ai.svg" aria-label="Abrir la arquitectura a tamaño completo">
-            <img src="arquitectura-private-ai.svg" width="1080" height="760" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" alt="Flujo de consulta entre usuario, asistente RAG y modelo; y flujo de documentos mediante indexación hacia una base de conocimiento. Quickstart prepara el clúster GPU, Supervisor y VKS.">
+            <img src="arquitectura-private-ai.svg" width="1080" height="816" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" alt="Flujo de consulta entre usuario, asistente RAG y modelo; y flujo de documentos mediante indexación hacia una base de conocimiento. Quickstart prepara el clúster GPU, Supervisor y VKS.">
           </a>
           <figcaption>Diagrama conceptual de VCFSTACK. El flujo de aplicación y la preparación de infraestructura se muestran por separado para facilitar la lectura.</figcaption>
         </figure>
-        <p>La generación aumentada por recuperación, o <strong>RAG</strong>, busca pasajes relacionados con una pregunta y los entrega al modelo como contexto. En VCF Private AI Services, <strong>Data Indexing and Retrieval</strong> prepara la base de conocimiento, <strong>Model Runtime y API Gateway</strong> sirven el modelo por API y <strong>Agent Builder</strong> permite prototipar un asistente que combina ambos. La aplicación puede presentar al usuario los pasajes y documentos en los que se apoya la respuesta. <a href="#fuente-servicios">[2]</a></p>
+        <p>La generación aumentada por recuperación, o <strong>RAG</strong>, busca pasajes relacionados con una pregunta y los entrega al modelo como contexto. En <a href="https://blogs.vmware.com/cloud-foundation/2026/01/15/activate-vcf-private-ai-services/">VCF Private AI Services</a>, <strong>Data Indexing and Retrieval</strong> prepara la base de conocimiento, <strong>Model Runtime y API Gateway</strong> sirven el modelo por API y <strong>Agent Builder</strong> permite prototipar un asistente que combina ambos. La aplicación puede presentar al usuario los pasajes y documentos en los que se apoya la respuesta.</p>
       </section>
 
       <section id="beneficios">
@@ -76,15 +76,6 @@
       <section id="piloto">
         <h2>Cómo plantearía el primer piloto</h2>
         <p>Empezaría en un entorno de pruebas con una colección acotada de documentos aprobados y preguntas con respuesta conocida. Mediría la calidad de las respuestas y comprobaría que el servicio puede indicar cuándo carece de información suficiente. También probaría con usuarios de distintos perfiles para verificar que la aplicación solo recupera documentos autorizados para cada uno. Con esa evidencia compararía la latencia, el consumo de GPU y el tiempo de búsqueda frente al proceso actual.</p>
-      </section>
-
-      <section id="fuentes">
-        <h2>Fuentes oficiales</h2>
-        <ol>
-          <li id="fuente-quickstart"><a href="https://blogs.vmware.com/cloud-foundation/2026/11/24/automate-day-0-ai-deployment-with-ai-infrastructure-quickstart-in-vcf-9-1-2/">Broadcom · AI Infrastructure Quickstart en VCF 9.1.2</a></li>
-          <li id="fuente-servicios"><a href="https://blogs.vmware.com/cloud-foundation/2026/01/15/activate-vcf-private-ai-services/">Broadcom · Activación de VCF Private AI Services</a></li>
-          <li><a href="https://www.vmware.com/products/cloud-infrastructure/vcf-private-ai-services">VMware by Broadcom · AI Services en VMware Cloud Foundation</a></li>
-        </ol>
       </section>
 
       <a class="button outline" href="../../index.html#/biblioteca">Volver a la biblioteca</a>

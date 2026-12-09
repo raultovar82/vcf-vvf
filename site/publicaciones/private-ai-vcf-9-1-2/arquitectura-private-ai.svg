@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 760" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 816" role="img" aria-labelledby="title desc">
   <title id="title">Arquitectura conceptual de IA privada en VCF 9.1.2</title>
   <desc id="desc">El flujo de aplicación va del usuario al asistente, que consulta una base de conocimiento e invoca un modelo. El flujo de datos lleva documentos autorizados mediante indexación a esa base de conocimiento. En la infraestructura, Quickstart configura el clúster GPU, activa Supervisor y prepara VKS.</desc>
   <defs>
@@ -14,7 +14,7 @@
       .path{stroke:#93e2db;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
     </style>
   </defs>
-  <rect width="1080" height="760" rx="25" fill="url(#bg)"/>
+  <rect width="1080" height="816" rx="25" fill="url(#bg)"/>
   <text x="48" y="53" class="label">VCFSTACK · PRIVATE AI</text>
   <text x="48" y="101" class="heading">Un asistente documental en VCF 9.1.2</text>
   <text x="48" y="145" class="note">Arquitectura lógica de referencia para un piloto RAG</text>
@@ -44,4 +44,7 @@
   <text class="card" x="716" y="646">VKS con NVIDIA Run:ai</text>
   <path class="path" d="M302 638H372"/><path class="path" d="M618 638H688"/>
   <text class="note" x="49" y="733">Validar identidad, permisos de documentos, salida de red y observabilidad antes de producción.</text>
+  <path d="M0 760H1080V791Q1080 816 1055 816H25Q0 816 0 791Z" fill="#f4f9fd"/>
+  <path d="M0 760H1080V765H0Z" fill="#c4e4f4"/>
+  <text x="48" y="798" style="fill:#0b2444;font-size:25px;font-weight:800">Raúl Tovar<tspan dx="15" style="fill:#526980;font-weight:500">|</tspan><tspan dx="15">VCFSTACK</tspan></text>
 </svg>
