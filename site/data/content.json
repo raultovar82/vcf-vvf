@@ -116,6 +116,16 @@
   ],
   "resources": [
     {
+      "id": "private-ai-vcf-9-1-2",
+      "title": "VCF Private AI en 9.1.2: de los hosts GPU al primer asistente interno",
+      "description": "Qué aporta AI Infrastructure Quickstart, cómo funciona un asistente RAG y qué casos de uso probar con VCF Private AI Services.",
+      "category": "Private AI",
+      "type": "Publicación",
+      "url": "publicaciones/private-ai-vcf-9-1-2/",
+      "featured": true,
+      "download": false
+    },
+    {
       "id": "vdefend-avi-vks-hol-2740-01",
       "title": "Seguridad e Ingress avanzado en VKS con vDefend y Avi",
       "description": "Qué aporta el laboratorio HOL-2740-01-ANS-L a la seguridad de aplicaciones Kubernetes y máquinas virtuales en VCF 9.1.",
