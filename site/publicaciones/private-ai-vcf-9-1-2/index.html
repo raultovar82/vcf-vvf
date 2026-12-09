@@ -1,0 +1,95 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VCF Private AI en 9.1.2: de los hosts GPU al primer asistente interno · VCFSTACK</title><meta name="description" content="Qué aporta AI Infrastructure Quickstart, cómo funciona un asistente RAG y qué casos de uso probar con VCF Private AI Services."><meta name="theme-color" content="#005f86"><link rel="canonical" href="https://raultovar82.github.io/vcf-vvf/publicaciones/private-ai-vcf-9-1-2/"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/style.css"><link rel="stylesheet" href="../../assets/article.css"><link rel="stylesheet" href="../../assets/analytics.css"><script src="../../assets/analytics.js" defer></script></head><body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="utility"><div class="wrap"><span>COMUNIDAD TÉCNICA · VCF / VVF</span><a href="../../admin/">Modo Admin <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="10" width="12" height="10" rx="2"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg></a></div></div>
+<header class="header"><div class="wrap navrow">
+ <a class="brand" href="../../index.html#/inicio" aria-label="VCFSTACK, inicio"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span><span>VCF<span class="brandlight">STACK</span><small>PRIVATE CLOUD KNOWLEDGE</small></span></a>
+ <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation">Menú <span>☰</span></button>
+ <nav id="navigation" aria-label="Principal"><a href="../../index.html#/inicio" data-route="inicio">Inicio</a><a href="../../index.html#/soluciones" data-route="soluciones">Soluciones VCF 9</a><a href="../../index.html#/webinars" data-route="webinars">Webinars</a><a href="../../index.html#/biblioteca" data-route="biblioteca">Biblioteca técnica</a></nav>
+ <a class="button small navcta" href="../../index.html#/biblioteca">Explorar recursos</a>
+</div><div class="spectrum"></div></header>
+
+<main id="main" tabindex="-1">
+  <section class="article-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="../../index.html#/inicio">Inicio</a> / <a href="../../index.html#/biblioteca">Biblioteca técnica</a> / Private AI</div>
+      <span class="eyebrow">PRIVATE AI · VMWARE CLOUD FOUNDATION</span>
+      <h1>VCF Private AI en 9.1.2: de los hosts GPU al primer asistente interno</h1>
+      <p class="lead">AI Infrastructure Quickstart reúne la preparación de la infraestructura en vCenter. Sobre esa base, VCF Private AI Services permite conectar modelos y datos internos para crear aplicaciones de IA.</p>
+      <div class="article-meta"><span>Por Raúl Tovar · VCFSTACK</span><span>VCF 9.1.2</span></div>
+    </div>
+  </section>
+  <div class="wrap article-layout">
+    <aside class="article-toc" aria-label="Contenido del artículo">
+      <strong>EN ESTA PUBLICACIÓN</strong>
+      <a href="#quickstart">Qué cambia en 9.1.2</a>
+      <a href="#arquitectura">Arquitectura del asistente</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#casos">Casos de uso</a>
+      <a href="#piloto">Primer piloto</a>
+      <a href="#fuentes">Fuentes</a>
+      <button class="button outline article-print" id="print-article">Guardar como PDF</button>
+    </aside>
+    <article class="article-body">
+      <p>Si tuviera que empezar un proyecto de IA privada sobre VCF, elegiría una pregunta que hoy obliga a buscar entre varios documentos internos. Un asistente que devuelve la respuesta y muestra los pasajes que la respaldan permite evaluar dos cosas a la vez: cuánto tiempo ahorra y qué tan confiable es el acceso a la información.</p>
+
+      <section id="quickstart">
+        <h2>Qué cambia en VCF 9.1.2</h2>
+        <p><strong>AI Infrastructure Quickstart</strong> llegó a disponibilidad general en VCF 9.1.2. Es un flujo guiado en vCenter que configura un clúster con hosts GPU compatibles, activa vSphere Supervisor y prepara un clúster de vSphere Kubernetes Service (VKS). En el flujo documentado por Broadcom se instalan componentes de NVIDIA, incluido Run:ai. Para entornos desconectados, el flujo contempla un registro de contenedores propio. <a href="#fuente-quickstart">[1]</a></p>
+        <p>El flujo deja preparada la infraestructura. Para llevar un asistente a producción todavía hay que definir sus fuentes de datos, permisos, métricas, capacidad y operación. También conviene validar la compatibilidad de GPU y red, los requisitos del balanceador y los derechos de los componentes de NVIDIA que requiera el diseño.</p>
+      </section>
+
+      <section id="arquitectura">
+        <h2>Arquitectura de un asistente documental</h2>
+        <figure>
+          <a href="arquitectura-private-ai.svg" aria-label="Abrir la arquitectura a tamaño completo">
+            <img src="arquitectura-private-ai.svg" width="1080" height="760" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" alt="Flujo de consulta entre usuario, asistente RAG y modelo; y flujo de documentos mediante indexación hacia una base de conocimiento. Quickstart prepara el clúster GPU, Supervisor y VKS.">
+          </a>
+          <figcaption>Diagrama conceptual de VCFSTACK. El flujo de aplicación y la preparación de infraestructura se muestran por separado para facilitar la lectura.</figcaption>
+        </figure>
+        <p>La generación aumentada por recuperación, o <strong>RAG</strong>, busca pasajes relacionados con una pregunta y los entrega al modelo como contexto. En VCF Private AI Services, <strong>Data Indexing and Retrieval</strong> prepara la base de conocimiento, <strong>Model Runtime y API Gateway</strong> sirven el modelo por API y <strong>Agent Builder</strong> permite prototipar un asistente que combina ambos. La aplicación puede presentar al usuario los pasajes y documentos en los que se apoya la respuesta. <a href="#fuente-servicios">[2]</a></p>
+      </section>
+
+      <section id="beneficios">
+        <h2>Beneficios que se pueden comprobar</h2>
+        <ul>
+          <li><strong>Control del dato.</strong> Mantener fuentes y modelos en un entorno administrado permite decidir dónde se procesan los datos y qué información puede salir. El resultado depende de las políticas de acceso, red y registro que se implanten.</li>
+          <li><strong>Menos trabajo manual de preparación.</strong> El flujo guiado reduce pasos dispersos entre virtualización y Kubernetes y da a infraestructura un punto de partida repetible para los pilotos.</li>
+          <li><strong>Reutilización entre aplicaciones.</strong> Servir modelos por API y gestionar las fuentes de conocimiento como componentes separados permite probar otros modelos o reutilizar una base documental según los permisos de cada equipo.</li>
+          <li><strong>Costos y rendimiento medibles.</strong> Comparar latencia, concurrencia, uso de GPU y costo por consulta antes de crecer ayuda a dimensionar con evidencia.</li>
+        </ul>
+      </section>
+
+      <section id="casos">
+        <h2>Casos de uso para empezar</h2>
+        <div class="table-scroll">
+          <table class="article-table">
+            <thead><tr><th scope="col">Caso</th><th scope="col">Primer entregable</th><th scope="col">Cómo medirlo</th></tr></thead>
+            <tbody>
+              <tr><td>Asistente de procedimientos</td><td>Respuestas con referencias a manuales y políticas vigentes.</td><td>Tiempo de búsqueda y proporción de respuestas respaldadas por una fuente.</td></tr>
+              <tr><td>Mesa de servicio de TI</td><td>Resumen de un incidente y sugerencias a partir de procedimientos aprobados, con revisión de un analista.</td><td>Tiempo de clasificación y porcentaje de sugerencias aceptadas.</td></tr>
+              <tr><td>Revisión de expedientes</td><td>Extracción de campos y síntesis para que un equipo revise cada expediente.</td><td>Exactitud por campo y tiempo de revisión humana.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="piloto">
+        <h2>Cómo plantearía el primer piloto</h2>
+        <p>Empezaría en un entorno de pruebas con una colección acotada de documentos aprobados y preguntas con respuesta conocida. Mediría la calidad de las respuestas y comprobaría que el servicio puede indicar cuándo carece de información suficiente. También probaría con usuarios de distintos perfiles para verificar que la aplicación solo recupera documentos autorizados para cada uno. Con esa evidencia compararía la latencia, el consumo de GPU y el tiempo de búsqueda frente al proceso actual.</p>
+      </section>
+
+      <section id="fuentes">
+        <h2>Fuentes oficiales</h2>
+        <ol>
+          <li id="fuente-quickstart"><a href="https://blogs.vmware.com/cloud-foundation/2026/11/24/automate-day-0-ai-deployment-with-ai-infrastructure-quickstart-in-vcf-9-1-2/">Broadcom · AI Infrastructure Quickstart en VCF 9.1.2</a></li>
+          <li id="fuente-servicios"><a href="https://blogs.vmware.com/cloud-foundation/2026/01/15/activate-vcf-private-ai-services/">Broadcom · Activación de VCF Private AI Services</a></li>
+          <li><a href="https://www.vmware.com/products/cloud-infrastructure/vcf-private-ai-services">VMware by Broadcom · AI Services en VMware Cloud Foundation</a></li>
+        </ol>
+      </section>
+
+      <a class="button outline" href="../../index.html#/biblioteca">Volver a la biblioteca</a>
+    </article>
+  </div>
+</main>
+<footer><div class="wrap footer-grid"><a class="brand footer-brand" href="../../index.html#/inicio"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span><span>VCF<span class="brandlight">STACK</span><small>CONOCIMIENTO QUE CONECTA</small></span></a><p>Un espacio para aprender, compartir y construir mejores nubes privadas.</p><div><a href="../../index.html#/soluciones">Soluciones</a><a href="../../index.html#/webinars">Webinars</a><a href="../../index.html#/biblioteca">Biblioteca técnica</a><a href="../../admin/">Administrar contenido</a></div></div><div class="wrap legal"><span>© 2026 VCFSTACK</span><span>Portal independiente. VMware y sus marcas pertenecen a sus respectivos titulares. No es un sitio oficial de Broadcom.</span></div></footer>
+<script>document.querySelector('#print-article').addEventListener('click',()=>window.print());document.querySelector('.menu-toggle').addEventListener('click',e=>{const open=document.querySelector('nav').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',String(open));});</script></body></html>

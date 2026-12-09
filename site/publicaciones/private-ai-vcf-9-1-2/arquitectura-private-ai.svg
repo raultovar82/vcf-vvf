@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 760" role="img" aria-labelledby="title desc">
+  <title id="title">Arquitectura conceptual de IA privada en VCF 9.1.2</title>
+  <desc id="desc">El flujo de aplicación va del usuario al asistente, que consulta una base de conocimiento e invoca un modelo. El flujo de datos lleva documentos autorizados mediante indexación a esa base de conocimiento. En la infraestructura, Quickstart configura el clúster GPU, activa Supervisor y prepara VKS.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06283e"/><stop offset="1" stop-color="#104561"/></linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#93e2db"/></marker>
+    <style>
+      text{font-family:system-ui,sans-serif;fill:#f2f8ff}
+      .label{font-size:18px;font-weight:750;letter-spacing:1.8px;fill:#93e2db}
+      .heading{font-size:38px;font-weight:780}
+      .box{fill:#163f54;stroke:#49758b;stroke-width:1.5}
+      .card{font-size:22px;font-weight:750}
+      .note{font-size:18px;fill:#bcd6e4}
+      .path{stroke:#93e2db;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1080" height="760" rx="25" fill="url(#bg)"/>
+  <text x="48" y="53" class="label">VCFSTACK · PRIVATE AI</text>
+  <text x="48" y="101" class="heading">Un asistente documental en VCF 9.1.2</text>
+  <text x="48" y="145" class="note">Arquitectura lógica de referencia para un piloto RAG</text>
+  <rect x="48" y="179" width="984" height="338" rx="20" fill="#092b40" stroke="#4d7c92"/>
+  <text x="70" y="213" class="label">FLUJOS DE CONSULTA E INDEXACIÓN</text>
+  <rect class="box" x="72" y="237" width="191" height="91" rx="12"/>
+  <rect class="box" x="331" y="237" width="303" height="91" rx="12"/>
+  <rect class="box" x="718" y="237" width="289" height="91" rx="12"/>
+  <text class="card" x="90" y="274">Usuario</text><text class="note" x="90" y="303">Consulta interna</text>
+  <text class="card" x="351" y="274">Asistente RAG</text><text class="note" x="351" y="303">App o Agent Builder</text>
+  <text class="card" x="738" y="274">Model Runtime</text><text class="note" x="738" y="303">Inferencia vía API Gateway</text>
+  <path class="path" d="M263 282H324"/><path class="path" d="M634 282H709"/>
+  <rect class="box" x="72" y="387" width="191" height="96" rx="12"/>
+  <rect class="box" x="331" y="387" width="303" height="96" rx="12"/>
+  <rect class="box" x="718" y="387" width="289" height="96" rx="12"/>
+  <text class="card" x="90" y="423">Documentos</text><text class="note" x="90" y="455">Fuentes autorizadas</text>
+  <text class="card" x="351" y="423">Indexación</text><text class="note" x="351" y="455">Data Indexing and Retrieval</text>
+  <text class="card" x="738" y="423">Base de conocimiento</text><text class="note" x="738" y="455">Índice para recuperar pasajes</text>
+  <path class="path" d="M263 433H324"/><path class="path" d="M634 433H709"/><path class="path" d="M838 387V355H480V336"/>
+  <rect x="48" y="543" width="984" height="160" rx="20" fill="#092b40" stroke="#4d7c92"/>
+  <text x="70" y="579" class="label">AI INFRASTRUCTURE QUICKSTART · DÍA 0</text>
+  <rect class="box" x="72" y="603" width="230" height="69" rx="12"/>
+  <rect class="box" x="380" y="603" width="238" height="69" rx="12"/>
+  <rect class="box" x="696" y="603" width="311" height="69" rx="12"/>
+  <text class="card" x="90" y="646">Clúster con GPU</text>
+  <text class="card" x="400" y="646">vSphere Supervisor</text>
+  <text class="card" x="716" y="646">VKS con NVIDIA Run:ai</text>
+  <path class="path" d="M302 638H372"/><path class="path" d="M618 638H688"/>
+  <text class="note" x="49" y="733">Validar identidad, permisos de documentos, salida de red y observabilidad antes de producción.</text>
+</svg>
