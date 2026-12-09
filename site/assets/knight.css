@@ -1,0 +1,6 @@
+.vcf-knight{display:inline-flex;align-items:center;gap:.55rem;width:max-content;max-width:100%;padding:.28rem .67rem .28rem .35rem;border:1px solid #a6d1df;border-radius:.65rem;background:#f4fbfe;color:#123c52;vertical-align:middle}
+.vcf-knight-icon{display:grid;place-items:center;flex:0 0 1.85rem;height:1.98rem;background:#0c4562;color:#e5fbff;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);font-family:"Segoe UI Symbol","DejaVu Sans",sans-serif;font-size:1.28rem;line-height:1;padding-bottom:.12rem}
+.vcf-knight-name{display:grid;gap:.12rem;line-height:1.12}
+.vcf-knight-name strong{font-size:.66rem;letter-spacing:.085em}
+.vcf-knight-name span{font-size:.84rem;font-weight:650}
+.hero .vcf-knight,.article-hero .vcf-knight{margin-top:.75rem}
